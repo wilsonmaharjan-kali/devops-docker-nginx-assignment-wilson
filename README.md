@@ -286,3 +286,4 @@ npm install
 # What I Learned
 
 From this assignment, I learned how to install Docker, verify the installation, run containers, use Docker images, create Dockerfiles, build Docker images, publish container ports, create Docker networks, serve static websites with NGINX, configure NGINX as a reverse proxy, and connect multiple containers using Docker networking. I also gained experience troubleshooting common Docker and NGINX issues and organizing a complete DevOps project for version control using GitHub.
+# devops-docker-nginx-assignment-wilson
